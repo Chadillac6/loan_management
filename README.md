@@ -1,8 +1,8 @@
 # loan_management
-Loan Management System Built on Java8 and Spring boot version 2.7.13
+Loan Management System Built on Java 21 and Spring Boot 3.4
 
 ## Before you make the clone of this project make sure you have the fllowing installed in your computer
-  - Java version 8
+  - Java version 21
   - maven
   - IDE (Eclipse, STS, intellij)
 
